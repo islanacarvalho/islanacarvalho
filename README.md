@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:2CB1BC,100:16161A&height=200&section=header&text=Islana%20Carvalho&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Java%20%26%20Spring%20Boot%20%E2%80%A2%20QA&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Islana Carvalho"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:2CB1BC,100:16161A&height=200&section=header&text=Islana%20Carvalho&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Java%20%2B%20Spring%20Boot%20%E2%80%A2%20QA&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Islana Carvalho"/>
 </p>
 
 <p align="center">
