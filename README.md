@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/islana-beatriz-039582327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/islana-carvalho-039582327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:islanacarvalho07@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://islanabeatriz.github.io/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
   <img src="https://komarev.com/ghpvc/?username=islanabeatriz&style=for-the-badge&color=2CB1BC&label=PROFILE+VIEWS" alt="Profile views"/>
