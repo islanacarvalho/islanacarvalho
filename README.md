@@ -12,8 +12,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/islana-carvalho-039582327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:islanacarvalho07@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://islanabeatriz.github.io/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
-  <img src="https://komarev.com/ghpvc/?username=islanabeatriz&style=for-the-badge&color=2CB1BC&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://islanacarvalho.github.io/islanabeatriz.github.io/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <img src="https://komarev.com/ghpvc/?username=islanacarvalho&style=for-the-badge&color=2CB1BC&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 ---
@@ -62,24 +62,24 @@ public class Islana extends Developer {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/islanabeatriz/secure-user-management-api">Secure User Management API</a></h3>
+      <h3>🔐 <a href="https://github.com/islanacarvalho/secure-user-management-api">Secure User Management API</a></h3>
       <p>REST API built with <b>Spring Boot</b> featuring validation, centralized error handling and automated tests.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
         <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
         <img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit"/>
       </p>
-      <a href="https://github.com/islanabeatriz/secure-user-management-api"><img src="https://img.shields.io/badge/View%20repo-%E2%86%92-7F5AF0?style=for-the-badge" alt="View repo"/></a>
+      <a href="https://github.com/islanacarvalho/secure-user-management-api"><img src="https://img.shields.io/badge/View%20repo-%E2%86%92-7F5AF0?style=for-the-badge" alt="View repo"/></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🖥️ <a href="https://github.com/islanabeatriz/secure-user-management-front">Secure User Management Front</a></h3>
+      <h3>🖥️ <a href="https://github.com/islanacarvalho/secure-user-management-front">Secure User Management Front</a></h3>
       <p>Web client for the API, built with <b>React + TypeScript</b> and Vite.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
         <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
       </p>
-      <a href="https://github.com/islanabeatriz/secure-user-management-front"><img src="https://img.shields.io/badge/View%20repo-%E2%86%92-2CB1BC?style=for-the-badge" alt="View repo"/></a>
+      <a href="https://github.com/islanacarvalho/secure-user-management-front"><img src="https://img.shields.io/badge/View%20repo-%E2%86%92-2CB1BC?style=for-the-badge" alt="View repo"/></a>
     </td>
   </tr>
 </table>
@@ -90,8 +90,8 @@ public class Islana extends Developer {
 
   | Project | What it is | Stack |
   |---|---|---|
-  | [islanabeatriz.github.io](https://github.com/islanabeatriz/islanabeatriz.github.io) | My portfolio — QA & development projects | HTML · CSS · JS |
-  | [cypress-basico-v2](https://github.com/islanabeatriz/cypress-basico-v2) | E2E testing course exercises | Cypress · JavaScript |
+  | [islanabeatriz.github.io](https://github.com/islanacarvalho/islanabeatriz.github.io) | My portfolio — QA & development projects | HTML · CSS · JS |
+  | [cypress-basico-v2](https://github.com/islanacarvalho/cypress-basico-v2) | E2E testing course exercises | Cypress · JavaScript |
 
 </details>
 
@@ -100,19 +100,19 @@ public class Islana extends Developer {
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=islanabeatriz&theme=tokyonight" alt="Stats"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=islanabeatriz&theme=tokyonight" alt="Languages"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=islanacarvalho&theme=tokyonight" alt="Stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=islanacarvalho&theme=tokyonight" alt="Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=islanabeatriz&theme=tokyonight&hide_border=true&ring=7F5AF0&fire=2CB1BC&currStreakLabel=2CB1BC" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=islanacarvalho&theme=tokyonight&hide_border=true&ring=7F5AF0&fire=2CB1BC&currStreakLabel=2CB1BC" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/islanabeatriz/islanabeatriz/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/islanabeatriz/islanabeatriz/output/github-snake.svg"/>
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/islanabeatriz/islanabeatriz/output/github-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/islanacarvalho/islanacarvalho/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/islanacarvalho/islanacarvalho/output/github-snake.svg"/>
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/islanacarvalho/islanacarvalho/output/github-snake.svg"/>
   </picture>
 </p>
 
